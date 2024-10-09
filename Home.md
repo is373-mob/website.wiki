@@ -3,7 +3,7 @@
 ## Initiative: Implement User Authentication System
 
 **Objective:**  
-Develop a robust and secure user authentication system that enables users to register and log in to the application seamlessly. This initiative aims to enhance user experience, ensure data security, and provide a foundation for future authentication-related features.
+As a user, I want to easily register and log in to the application securely so that I can access and use the platform without hassle while ensuring my personal data is protected.
 
 ---
 

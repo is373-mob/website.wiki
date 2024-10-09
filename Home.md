@@ -3,7 +3,7 @@
 ## Initiative: Implement User Authentication System
 
 **Objective:**  
-As a user, I want to easily register and log in to the application securely so that I can access and use the platform without hassle while ensuring my personal data is protected.
+As a user, I want to easily register and log in to the application securely, so that I can access my personal account and enjoy a safe and personalized experience.
 
 ---
 
